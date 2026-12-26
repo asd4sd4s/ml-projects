@@ -1,25 +1,18 @@
-a = int(input())
-if a < 0 or a > 36:
-    print("ошибка")
-elif 1 <= a <= 10:
-    if a % 2 == 0:
-        print("черный")
-    else:
-        print("красный")
-elif 11 <= a <= 18:
-    if a % 2 == 0:
-        print("красный")
-    else:
-        print("черный")
-elif 19 <= a <= 28:
-    if a % 2 == 0:
-        print("черный")
-    else:
-        print("красный")
-elif 29 <= a <= 36:
-    if a % 2 == 0:
-        print("красный")
-    else:
-        print("черный")
+a1 = int(input())
+b1 = int(input())
+a2 = int(input())
+b2 = int(input())
+if a1 > a2:
+    n1 = a1
 else:
-    print("зеленый")
+    n1 = a2
+if b1 < b2:
+    k1 = b1
+else:
+    k1 = b2
+if n1 == k1:
+    print(n1)
+elif n1 < k1:
+    print(n1, k1)
+else:
+    print("пустое множество")
