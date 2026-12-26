@@ -1,18 +1,21 @@
-a1 = int(input())
-b1 = int(input())
-a2 = int(input())
-b2 = int(input())
-if a1 > a2:
-    n1 = a1
+print("Напишите 2 числа")
+a = int(input())
+b = int(input())
+if a < 0 or b < 0:
+    print("Неверные числа")
 else:
-    n1 = a2
-if b1 < b2:
-    k1 = b1
-else:
-    k1 = b2
-if n1 == k1:
-    print(n1)
-elif n1 < k1:
-    print(n1, k1)
-else:
-    print("пустое множество")
+    print("Выполняемая операция?")
+    c = input()
+    if c == "*":
+        print(a, "*", b, "=", a * b)
+    elif c == "+":
+        print(a, "+", b, "=", a + b)
+    elif c == "-":
+        print(a, "-", b, "=", a - b)
+    elif c == "/":
+        if b != 0:
+            print(a, "/", b, "=", a / b)
+        else:
+            print("На ноль делить нельзя!")
+    else:
+        print("Неверная операция")
